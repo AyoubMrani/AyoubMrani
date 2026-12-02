@@ -20,7 +20,7 @@ Designed and evaluated a **hybrid dense/BM25 retriever** for IT incident resolut
 [Read Full Report →](https://github.com/AyoubMrani/incident-report-generator)
 
 ### 🎓 Education
-- **Master's Degree** in Data Science & AI — ENS Tétouan (2024–Current)
+- **Master's Degree** in Data Science & AI — ENS Tétouan (2024–2026)
 - **Professional Bachelor's** in Software & Web Development — ENS Tétouan (2023–2024)
 - **Specialized Technician Diploma** in Digital Development — OFPPT (2021–2023)
 
